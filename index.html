@@ -54,6 +54,22 @@
       transition: background .2s ease, color .2s ease;
     }
 
+    .course-acknowledgement {
+      max-width: 1240px;
+      margin: 0 auto .8rem;
+      padding: 0 1.5rem;
+      color: var(--muted);
+      font-size: .7rem;
+      line-height: 1.4;
+      opacity: .82;
+    }
+
+    .course-acknowledgement a {
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
     header {
       max-width: 1240px;
       margin: 0 auto;
@@ -556,6 +572,10 @@
 <body>
 
   <header>
+    <p class="course-acknowledgement">
+      This web page was created in partial fulfillment of the Constellation course Compsci 174CN:
+      <a href="https://courses.cs.duke.edu/current/compsci174cn/" target="_blank" rel="noopener noreferrer">https://courses.cs.duke.edu/current/compsci174cn/</a>
+    </p>
     <div class="hero">
       <div class="hero-copy">
         <span class="eyebrow">✦ A little gallery of big ideas</span>
